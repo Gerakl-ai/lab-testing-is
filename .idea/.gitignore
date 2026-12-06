@@ -1,0 +1,5 @@
+# keep run configs and interpreter in the repo copy; ignore caches
+/shelf/
+/workspace.xml
+/httpRequests/
+/copilot
